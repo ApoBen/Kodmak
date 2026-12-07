@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Kodmak</string>
+    <string name="app_subtitle">Shizuku APK Yükleyici</string>
+    <string name="cd_refresh_shizuku">Shizuku durumunu yenile</string>
+    <string name="cd_clear_selection">Seçimi temizle</string>
+
+    <!-- Shizuku status -->
+    <string name="shizuku_ready_title">Shizuku Hazır</string>
+    <string name="shizuku_ready_desc">Aktif yetki: %1$s • Kuruluma hazır.</string>
+    <string name="shizuku_permission_title">Shizuku İzni Gerekli</string>
+    <string name="shizuku_permission_desc">Kodmak\'ın doğrudan APK kurabilmesi için Shizuku izni vermeniz gerekir.</string>
+    <string name="shizuku_not_running_title">Shizuku Çalışmıyor</string>
+    <string name="shizuku_not_running_desc">Shizuku uygulamasını açıp Kablosuz Hata Ayıklama veya ADB ile başlatın.</string>
+    <string name="shizuku_not_installed_title">Shizuku Yüklü Değil</string>
+    <string name="shizuku_not_installed_desc">Kodmak, ADB/Shell yetkisi için Shizuku gerektirir.</string>
+    <string name="btn_grant_shizuku">Shizuku İzni Ver</string>
+    <string name="btn_open_shizuku">Shizuku\'yu Aç</string>
+    <string name="btn_refresh">Yenile</string>
+    <string name="btn_download_shizuku">Shizuku\'yu İndir</string>
+
+    <!-- APK picker & metadata -->
+    <string name="apk_analyzing">APK paketi analiz ediliyor…</string>
+    <string name="apk_select_title">Kurulacak APK Dosyasını Seçin</string>
+    <string name="apk_select_desc">Dosya yöneticisinden veya tarayıcıdan bir .apk dosyasına tıklayıp Kodmak ile de açabilirsiniz.</string>
+    <string name="btn_select_apk">APK Dosyası Seç</string>
+    <string name="btn_select_another_apk">Başka APK Seç</string>
+    <string name="relation_new_install">Yeni Kurulum</string>
+    <string name="relation_update">Güncelleme (v%1$s → v%2$s)</string>
+    <string name="relation_reinstall">Yeniden Kurulum</string>
+    <string name="relation_downgrade">Sürüm Düşürme (-d önerilir)</string>
+    <string name="chip_min_sdk">minSdk %1$d</string>
+    <string name="chip_target_sdk">targetSdk %1$d</string>
+    <string name="label_signing_sha256">İmza SHA-256</string>
+
+    <!-- Developer options -->
+    <string name="dev_options_title">Geliştirici Bayrakları</string>
+    <string name="dev_options_default">Varsayılan</string>
+    <string name="opt_replace_title">Mevcut uygulamanın üzerine yaz (-r)</string>
+    <string name="opt_replace_desc">Verileri koruyarak güncelleme veya yeniden kurulum yapar.</string>
+    <string name="opt_test_title">Test-Only APK izni (-t)</string>
+    <string name="opt_test_desc">Android Studio / debug testOnly paketlerini kurar.</string>
+    <string name="opt_bypass_sdk_title">Düşük targetSdk engelini aş</string>
+    <string name="opt_bypass_sdk_desc">Android 14+ eski SDK engellemesini atlar.</string>
+    <string name="opt_downgrade_title">Sürüm düşürmeye izin ver (-d)</string>
+    <string name="opt_downgrade_desc">Daha eski bir versionCode kurarken gerekir.</string>
+    <string name="opt_grant_perms_title">Tüm çalışma zamanı izinlerini ver (-g)</string>
+    <string name="opt_grant_perms_desc">APK\'nın istediği runtime izinleri kurulumda onaylar.</string>
+    <string name="opt_installer_pkg_label">Özel Installer Paketi (-i, opsiyonel)</string>
+    <string name="opt_installer_pkg_placeholder">örn. com.android.vending</string>
+
+    <!-- Install flow -->
+    <string name="btn_fast_install">Kur</string>
+    <string name="btn_installing">Kuruluyor…</string>
+    <string name="phase_streaming">APK aktarılıyor…</string>
+    <string name="phase_verifying">Paket doğrulanıyor ve kuruluyor…</string>
+    <string name="install_success_title">Kurulum Tamamlandı</string>
+    <string name="install_duration">Süre: %1$.2f saniye</string>
+    <string name="btn_launch_app">Uygulamayı Aç</string>
+    <string name="install_error_title">Kurulum Başarısız</string>
+    <string name="label_technical_output">Teknik Çıktı</string>
+
+    <!-- Error explanations -->
+    <string name="err_apk_read">APK dosyası incelenemedi.</string>
+    <string name="err_invalid_apk">Geçerli bir Android APK paketi değil.</string>
+    <string name="err_shizuku_not_ready">Shizuku servisi hazır değil. Lütfen Shizuku bağlantısını yenileyin.</string>
+    <string name="err_apk_open_failed">APK dosyası okunamadı. Dosya taşınmış veya erişim izni sona ermiş olabilir.</string>
+    <string name="err_shizuku_comm">Shizuku ile iletişim kurulamadı.</string>
+    <string name="err_downgrade">Daha eski bir sürüm yükleniyor. \"Sürüm düşürmeye izin ver (-d)\" seçeneğini açın (yalnızca debug uygulamalar için; aksi halde önce kaldırın).</string>
+    <string name="err_signature_mismatch">Mevcut uygulamanın imzası bu APK ile uyuşmuyor. Önce kurulu uygulamayı kaldırmanız gerekir.</string>
+    <string name="err_low_sdk">APK\'nın targetSdk sürümü çok düşük. \"Düşük targetSdk engelini aş\" seçeneğini açın.</string>
+    <string name="err_older_sdk">Bu APK daha yeni bir Android sürümü gerektiriyor (minSdk cihazdan yüksek).</string>
+    <string name="err_user_restricted">Kurulum sistem ayarları tarafından engellendi. Xiaomi/HyperOS cihazlarda Geliştirici Seçenekleri\'nden \"USB üzerinden yükle\" ayarını açın.</string>
+    <string name="err_aborted">Kurulum iptal edildi veya Play Protect doğrulaması tarafından engellendi.</string>
+    <string name="err_split_required">Bu uygulama Split APK (.apks/.xapk) gerektiriyor veya eksik bir APK.</string>
+    <string name="err_already_exists">Uygulama zaten kurulu. \"Mevcut uygulamanın üzerine yaz (-r)\" seçeneğini açın.</string>
+    <string name="err_timeout">Kurulum zaman aşımına uğradı (120 sn). Sistem veya Play Protect onay penceresi olup olmadığını kontrol edin.</string>
+    <string name="err_test_only">Bu bir test-only APK. \"Test-Only APK izni (-t)\" seçeneğini açın.</string>
+    <string name="err_no_matching_abis">Bu APK cihazınızın işlemci mimarisi (ABI) ile uyumlu değil.</string>
+    <string name="err_insufficient_storage">Cihazda kurulum için yeterli depolama alanı yok.</string>
+    <string name="err_parse_failed">APK dosyası bozuk veya geçersiz görünüyor.</string>
+    <string name="err_generic">Kurulum başarısız oldu. Aşağıdaki teknik çıktıyı inceleyin.</string>
+</resources>

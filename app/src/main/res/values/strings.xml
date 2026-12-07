@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">Kodmak</string>
+    <string name="app_subtitle">Shizuku APK Installer</string>
+    <string name="cd_refresh_shizuku">Refresh Shizuku status</string>
+    <string name="cd_clear_selection">Clear selection</string>
+
+    <!-- Shizuku status -->
+    <string name="shizuku_ready_title">Shizuku Ready</string>
+    <string name="shizuku_ready_desc">Active privilege: %1$s • Ready to install.</string>
+    <string name="shizuku_permission_title">Shizuku Permission Required</string>
+    <string name="shizuku_permission_desc">Grant Shizuku permission so Kodmak can install APKs directly.</string>
+    <string name="shizuku_not_running_title">Shizuku Not Running</string>
+    <string name="shizuku_not_running_desc">Open Shizuku and start it via Wireless Debugging or ADB.</string>
+    <string name="shizuku_not_installed_title">Shizuku Not Installed</string>
+    <string name="shizuku_not_installed_desc">Kodmak requires Shizuku for ADB/Shell install privileges.</string>
+    <string name="btn_grant_shizuku">Grant Shizuku Permission</string>
+    <string name="btn_open_shizuku">Open Shizuku</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_download_shizuku">Download Shizuku</string>
+
+    <!-- APK picker & metadata -->
+    <string name="apk_analyzing">Analyzing APK package…</string>
+    <string name="apk_select_title">Select an APK to Install</string>
+    <string name="apk_select_desc">You can also tap any .apk file in your file manager or browser and open it with Kodmak.</string>
+    <string name="btn_select_apk">Select APK File</string>
+    <string name="btn_select_another_apk">Select Another APK</string>
+    <string name="relation_new_install">New Install</string>
+    <string name="relation_update">Update (v%1$s → v%2$s)</string>
+    <string name="relation_reinstall">Reinstall</string>
+    <string name="relation_downgrade">Downgrade (-d recommended)</string>
+    <string name="chip_min_sdk">minSdk %1$d</string>
+    <string name="chip_target_sdk">targetSdk %1$d</string>
+    <string name="label_signing_sha256">Signing SHA-256</string>
+
+    <!-- Developer options -->
+    <string name="dev_options_title">Developer Flags</string>
+    <string name="dev_options_default">Default</string>
+    <string name="opt_replace_title">Replace existing app (-r)</string>
+    <string name="opt_replace_desc">Updates or reinstalls while keeping existing app data.</string>
+    <string name="opt_test_title">Allow test-only APKs (-t)</string>
+    <string name="opt_test_desc">Permits installing debug / Android Studio testOnly packages.</string>
+    <string name="opt_bypass_sdk_title">Bypass low targetSdk block</string>
+    <string name="opt_bypass_sdk_desc">Bypasses Android 14+ low targetSdk installation restriction.</string>
+    <string name="opt_downgrade_title">Allow version downgrade (-d)</string>
+    <string name="opt_downgrade_desc">Required when installing an older versionCode over a newer one.</string>
+    <string name="opt_grant_perms_title">Grant all runtime permissions (-g)</string>
+    <string name="opt_grant_perms_desc">Automatically grants requested runtime permissions on install.</string>
+    <string name="opt_installer_pkg_label">Custom Installer Package (-i, optional)</string>
+    <string name="opt_installer_pkg_placeholder">e.g. com.android.vending</string>
+
+    <!-- Install flow -->
+    <string name="btn_fast_install">Install</string>
+    <string name="btn_installing">Installing…</string>
+    <string name="phase_streaming">Streaming APK…</string>
+    <string name="phase_verifying">Verifying and installing package…</string>
+    <string name="install_success_title">Installation Complete</string>
+    <string name="install_duration">Duration: %1$.2f seconds</string>
+    <string name="btn_launch_app">Open App</string>
+    <string name="install_error_title">Installation Failed</string>
+    <string name="label_technical_output">Technical Output</string>
+
+    <!-- Error explanations -->
+    <string name="err_apk_read">Could not inspect the selected APK file.</string>
+    <string name="err_invalid_apk">Not a valid Android APK package.</string>
+    <string name="err_shizuku_not_ready">Shizuku service is not ready. Please refresh the Shizuku connection.</string>
+    <string name="err_apk_open_failed">Could not open APK file. It may have been moved or access expired.</string>
+    <string name="err_shizuku_comm">Failed to communicate with Shizuku.</string>
+    <string name="err_downgrade">Installing an older version. Enable "Allow version downgrade (-d)" (debuggable apps only; otherwise uninstall first).</string>
+    <string name="err_signature_mismatch">The existing app has a different signature. Uninstall it first.</string>
+    <string name="err_low_sdk">APK targetSdk is too low. Enable "Bypass low targetSdk block".</string>
+    <string name="err_older_sdk">This APK requires a newer Android version (minSdk is higher than this device).</string>
+    <string name="err_user_restricted">Installation was blocked by system settings. On Xiaomi/HyperOS, enable "Install via USB" in Developer Options.</string>
+    <string name="err_aborted">Installation was aborted or blocked by Play Protect verification.</string>
+    <string name="err_split_required">This package requires split APKs (.apks/.xapk) or is an incomplete APK.</string>
+    <string name="err_already_exists">Package already exists. Enable "Replace existing app (-r)".</string>
+    <string name="err_timeout">Installation timed out (120s). Check for any system or Play Protect prompts.</string>
+    <string name="err_test_only">This is a test-only APK. Enable "Allow test-only APKs (-t)".</string>
+    <string name="err_no_matching_abis">This APK is not compatible with your device CPU architecture (ABI).</string>
+    <string name="err_insufficient_storage">Not enough storage space on device for installation.</string>
+    <string name="err_parse_failed">The APK file appears corrupted or invalid.</string>
+    <string name="err_generic">Installation failed. Check the technical output below.</string>
+</resources>
