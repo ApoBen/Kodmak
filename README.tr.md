@@ -5,11 +5,11 @@
 Android geliştiricileri için Shizuku tabanlı, hızlı ve hafif APK yükleyici.  
 Shizuku · Doğrudan `pm` Akışı · Geliştirici Bayrakları · Material 3 · Android 8–16
 
-![status](https://img.shields.io/badge/durum-aktif-22c55e?style=flat-square)
-![license](https://img.shields.io/badge/lisans-MIT-0284c7?style=flat-square)
-![platform](https://img.shields.io/badge/platform-Android%208.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)
-![backend](https://img.shields.io/badge/altyap%C4%B1-Shizuku-6366f1?style=flat-square)
-![built with](https://img.shields.io/badge/teknoloji-Kotlin%20%2B%20Compose-18181b?style=flat-square&logo=kotlin&logoColor=white)
+![status](https://img.shields.io/static/v1?label=durum&message=aktif&color=22c55e&style=flat-square)
+![license](https://img.shields.io/static/v1?label=lisans&message=MIT&color=0284c7&style=flat-square)
+![platform](https://img.shields.io/static/v1?label=platform&message=Android%208.0%2B&color=3ddc84&style=flat-square&logo=android&logoColor=white)
+![backend](https://img.shields.io/static/v1?label=altyapi&message=Shizuku&color=6366f1&style=flat-square)
+![built with](https://img.shields.io/static/v1?label=teknoloji&message=Kotlin%20%2B%20Compose&color=18181b&style=flat-square&logo=kotlin&logoColor=white)
 
 [English](README.md) · [Türkçe](README.tr.md)
 

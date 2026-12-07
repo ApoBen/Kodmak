@@ -5,11 +5,11 @@
 A fast, lightweight Shizuku-based APK installer built for Android developers.  
 Shizuku · Direct `pm` Streaming · Developer Flags · Material 3 · Android 8–16
 
-![status](https://img.shields.io/badge/status-active-22c55e?style=flat-square)
-![license](https://img.shields.io/badge/license-MIT-0284c7?style=flat-square)
-![platform](https://img.shields.io/badge/platform-Android%208.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white)
-![backend](https://img.shields.io/badge/backend-Shizuku-6366f1?style=flat-square)
-![built with](https://img.shields.io/badge/built%20with-Kotlin%20%2B%20Compose-18181b?style=flat-square&logo=kotlin&logoColor=white)
+![status](https://img.shields.io/static/v1?label=status&message=active&color=22c55e&style=flat-square)
+![license](https://img.shields.io/static/v1?label=license&message=MIT&color=0284c7&style=flat-square)
+![platform](https://img.shields.io/static/v1?label=platform&message=Android%208.0%2B&color=3ddc84&style=flat-square&logo=android&logoColor=white)
+![backend](https://img.shields.io/static/v1?label=backend&message=Shizuku&color=6366f1&style=flat-square)
+![built with](https://img.shields.io/static/v1?label=built%20with&message=Kotlin%20%2B%20Compose&color=18181b&style=flat-square&logo=kotlin&logoColor=white)
 
 [English](README.md) · [Türkçe](README.tr.md)
 
